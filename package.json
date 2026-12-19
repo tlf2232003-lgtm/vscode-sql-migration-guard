@@ -1,0 +1,51 @@
+{
+  "name": "sql-migration-guard",
+  "displayName": "SQL Migration Lock-Risk Guard",
+  "description": "100% offline SQL migration lock-risk & zero-downtime auditor for PostgreSQL, MySQL, and SQLite. Inline diagnostics, status bar safety badge, and zero-downtime rewrite hints.",
+  "version": "1.0.0",
+  "publisher": "soldevtools",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "sql",
+    "migration",
+    "postgres",
+    "postgresql",
+    "mysql",
+    "sqlite",
+    "zero-downtime",
+    "ddl",
+    "linter",
+    "database"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tlf2232003-lgtm/vscode-sql-migration-guard"
+  },
+  "activationEvents": [
+    "onLanguage:sql"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "sqlMigrationGuard.showAuditSummary",
+        "title": "SQL Migration Guard: Show Audit Summary"
+      },
+      {
+        "command": "sqlMigrationGuard.openBrowserChecker",
+        "title": "SQL Migration Guard: Open Browser Checker"
+      }
+    ]
+  }
+}
